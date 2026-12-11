@@ -137,6 +137,12 @@ done
 
 ---
 
+## Module Documentation
+
+- [`app/README.md`](app/README.md) — Wear OS Kotlin app architecture (`HealthSensorService`, `PpgSignalProcessor`, `HealthConnectPublisher`, Compose UI)
+
+---
+
 ## License
 
-MIT License. Developed for research and physiological data acquisition on Wear OS and Samsung Health Sensor API.
+[MIT License](LICENSE). Developed for research and physiological data acquisition on Wear OS and Samsung Health Sensor API.
